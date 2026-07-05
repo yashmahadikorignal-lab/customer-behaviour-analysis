@@ -1,0 +1,14 @@
+# Python virtual environments — never commit these
+myenv/
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
